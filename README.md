@@ -2,7 +2,7 @@
 
 적의 공격 타이밍을 읽고 회피와 방어로 빈틈을 노리는 **PC 소울라이크 액션 게임**입니다. 첫 팀 프로젝트에서 게임 플레이를 Unreal Engine Blueprints로 구현하고, 다섯 명의 디자이너가 제작한 작업물을 하나의 플레이 흐름으로 통합했습니다.
 
-[프로젝트 홈페이지](https://kdw1102.imweb.me/DAWN) · [플레이 영상: 튜토리얼부터 보스전까지](https://youtu.be/ywilBaU21Kw) · [게임 빌드 다운로드](https://naver.me/FQuvLIed)
+[프로젝트 홈페이지](https://kdw1102.imweb.me/DAWN) · [플레이 영상](https://youtu.be/ywilBaU21Kw) · [게임 빌드 다운로드](https://naver.me/FQuvLIed)
 
 [![DAWN 대표 화면 · 플레이 영상 열기](https://cdn-optimized.imweb.me/v2/brand/S20260802eaf9fc95f5402/dca56c8b-d2a5-4de5-8aca-3ee6529df69c)](https://youtu.be/ywilBaU21Kw)
 
