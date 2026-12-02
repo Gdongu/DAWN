@@ -1,6 +1,6 @@
 # DAWN
 
-적의 공격 타이밍을 읽고 회피와 방어로 빈틈을 노리는 **PC 소울라이크 액션 게임**입니다. 첫 팀 프로젝트에서 게임 플레이를 Unreal Engine Blueprints로 구현하고, 다섯 명의 디자이너가 제작한 작업물을 하나의 플레이 흐름으로 통합했습니다.
+적의 공격 타이밍을 읽고 회피와 방어로 빈틈을 노리는 **PC 소울라이크 액션 게임**입니다. 첫 팀 프로젝트에서 게임 플레이를 Unreal Engine Blueprint로 구현하고, 다섯 명의 디자이너가 제작한 작업물을 하나의 플레이 흐름으로 통합했습니다.
 
 [프로젝트 홈페이지](https://kdw1102.imweb.me/DAWN) · [플레이 영상](https://youtu.be/ywilBaU21Kw) · [게임 빌드 다운로드](https://naver.me/FQuvLIed)
 
@@ -18,13 +18,13 @@
 
 ## 대표 블루프린트
 
-### 1. 검이 닿은 대상을 판정하고 피해를 전달하기
+### 1. 무기에 닿은 대상을 판정하고 피해를 전달하기
 
-검에 설정한 시작점과 끝점의 월드 좌표 사이에서 반경 25의 `Sphere Trace For Objects`로 Pawn을 검사합니다. 자기 자신은 검사 대상에서 제외하고, 충돌이 검출되면 Hit Result에서 대상과 충돌 위치를 꺼냅니다.
+무기에 설정한 시작점과 끝점의 월드 좌표 사이에서 반경 25의 `Sphere Trace For Objects`로 Pawn을 검사합니다. 자기 자신은 검사 대상에서 제외하고, 충돌이 검출되면 Hit Result에서 대상과 충돌 위치를 꺼냅니다.
 
 [![검의 두 지점을 사용한 Sphere Trace와 Hit Result 분해](blueprints/01-combat/Trace1.png)](blueprints/01-combat/Trace1.png)
 
-[후속 그래프](blueprints/01-combat/Trace2.png)에서는 `Do Once`를 거쳐 검의 공격력을 `Apply Damage`에 전달하고 충돌 위치에서 타격음과 이펙트를 재생합니다. [피격 측 그래프](blueprints/01-combat/Damage1.png)는 방어·회피 여부와 스태미나에 따라 후속 처리를 나눕니다.
+[후속 그래프](blueprints/01-combat/Trace2.png)에서는 `Do Once`를 거쳐 무기의 공격력을 `Apply Damage`에 전달하고 충돌 위치에서 타격음과 이펙트를 재생합니다. [피격 측 그래프](blueprints/01-combat/Damage1.png)는 방어·회피 여부와 스태미나에 따라 후속 처리를 나눕니다.
 
 ### 2. 재시작 후에도 체크포인트 위치 이어가기
 
@@ -38,7 +38,7 @@
 
 | 테마 | 확인할 동작 | 개별 캡처 |
 | --- | --- | --- |
-| [전투 판정](blueprints/01-combat/) | 검 트레이스와 피해 적용, 방어·회피 상태에 따른 피격 분기 | [Trace1](blueprints/01-combat/Trace1.png) · [Trace2](blueprints/01-combat/Trace2.png) · [Damage1](blueprints/01-combat/Damage1.png) · [Damage2](blueprints/01-combat/Damage2.png) |
+| [전투 판정](blueprints/01-combat/) | 무기 트레이스와 피해 적용, 방어·회피 상태에 따른 피격 분기 | [Trace1](blueprints/01-combat/Trace1.png) · [Trace2](blueprints/01-combat/Trace2.png) · [Damage1](blueprints/01-combat/Damage1.png) · [Damage2](blueprints/01-combat/Damage2.png) |
 | [방향 회피](blueprints/02-dodge/) | 입력 방향 기록과 방향별 회피 몽타주 선택 | [Dodge2](blueprints/02-dodge/Dodge2.png) · [Dodge1](blueprints/02-dodge/Dodge1.png) |
 | [타깃 락온](blueprints/03-lock-on/) | 카메라 기준 위치·방향 계산, 대상 표시 부착, 타깃을 향한 시점 회전 | [Lockon1](blueprints/03-lock-on/Lockon1.png) · [Lockon2](blueprints/03-lock-on/Lockon2.png) · [Lockon3](blueprints/03-lock-on/Lockon3.png) |
 | [성장·드롭](blueprints/04-growth-and-loot/) | 몬스터 처치 보상과 포션 생성 확률, 경험치에 따른 레벨·능력치 갱신 | [MonsterDrop](blueprints/04-growth-and-loot/MonsterDrop.png) · [Levelup](blueprints/04-growth-and-loot/Levelup.png) |
